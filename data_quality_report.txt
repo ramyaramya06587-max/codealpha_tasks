@@ -1,0 +1,33 @@
+CODEALPHA - WEB SCRAPING DATA QUALITY REPORT
+==================================================
+Total records: 1000
+Total columns: 5
+Missing values: 0
+Duplicate records: 0
+
+PRICE ANALYSIS
+------------------------------
+Minimum price: £10.00
+Maximum price: £59.99
+Average price: £35.07
+Median price: £35.98
+
+RATING DISTRIBUTION
+------------------------------
+One: 226 books
+Three: 203 books
+Five: 196 books
+Two: 196 books
+Four: 179 books
+
+AVAILABILITY
+------------------------------
+In stock: 1000 books
+
+DATA QUALITY CHECK
+------------------------------
+Title: 0 missing values
+Price: 0 missing values
+Availability: 0 missing values
+Rating: 0 missing values
+Product URL: 0 missing values
