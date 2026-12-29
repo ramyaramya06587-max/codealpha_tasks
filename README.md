@@ -41,4 +41,4 @@ This repository contains three projects completed as part of the CodeAlpha Data 
 **Batch:** December 2026
 
 ## Author
-Ramya Jagdish
+Ramya Jagadish
